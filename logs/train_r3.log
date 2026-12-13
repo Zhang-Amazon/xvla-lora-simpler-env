@@ -1,0 +1,73 @@
+/home/zx/miniconda3/envs/XVLA/lib/python3.10/site-packages/torch/jit/_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+18:22:22 | INFO | __main__ | Args: Namespace(models='/home/zx/vla_project/models/X-VLA-WidowX', output_dir='/home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only', train_metas_path='/home/zx/vla_project/X-VLA-main/BridgeData/bridge_train_meta_v2.json', batch_size=1, learning_rate=5e-05, learning_coef=1.0, head_lr_scale=0.0, soft_lr_scale=0.0, weight_decay=0.0, betas=(0.9, 0.95), max_grad_norm=1.0, iters=1000, freeze_steps=0, warmup_steps=0, use_cosine_decay=False, min_lr_ratio=0.1, save_interval=100, log_interval=20, seed=0)
+Florence2ForConditionalGeneration has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+trainable params: 11,868,760 || all params: 891,351,216 || trainable%: 1.3315
+use action mode: ee6d
+== dataset Bridge with 1217 trajs
+18:22:24 | INFO | __main__ | 🚀 Start training for 1000 iterations | world_size=1
+18:22:25 | INFO | __main__ | [0/1000] loss=2.1394 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.08s/it)
+18:22:29 | INFO | __main__ | [20/1000] loss=0.9458 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:22:33 | INFO | __main__ | [40/1000] loss=1.0828 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.19s/it)
+18:22:37 | INFO | __main__ | [60/1000] loss=1.5970 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.19s/it)
+18:22:41 | INFO | __main__ | [80/1000] loss=2.9137 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.19s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-100
+18:22:45 | INFO | __main__ | [100/1000] loss=0.8624 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:22:49 | INFO | __main__ | [120/1000] loss=0.1947 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.19s/it)
+18:22:53 | INFO | __main__ | [140/1000] loss=0.6830 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:22:57 | INFO | __main__ | [160/1000] loss=3.0996 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:23:01 | INFO | __main__ | [180/1000] loss=3.7776 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-200
+18:23:05 | INFO | __main__ | [200/1000] loss=0.5778 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:23:09 | INFO | __main__ | [220/1000] loss=1.0046 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:23:13 | INFO | __main__ | [240/1000] loss=0.3524 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:23:17 | INFO | __main__ | [260/1000] loss=0.1712 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.19s/it)
+18:23:21 | INFO | __main__ | [280/1000] loss=0.2209 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-300
+18:23:24 | INFO | __main__ | [300/1000] loss=1.6353 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:23:28 | INFO | __main__ | [320/1000] loss=0.3029 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.19s/it)
+18:23:32 | INFO | __main__ | [340/1000] loss=0.1886 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:23:36 | INFO | __main__ | [360/1000] loss=7.2264 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.19s/it)
+18:23:40 | INFO | __main__ | [380/1000] loss=0.2015 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-400
+18:23:44 | INFO | __main__ | [400/1000] loss=0.4839 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:23:48 | INFO | __main__ | [420/1000] loss=0.2723 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:23:52 | INFO | __main__ | [440/1000] loss=0.8322 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:23:56 | INFO | __main__ | [460/1000] loss=1.3995 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:24:00 | INFO | __main__ | [480/1000] loss=0.4606 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-500
+18:24:04 | INFO | __main__ | [500/1000] loss=0.6978 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:24:08 | INFO | __main__ | [520/1000] loss=0.9661 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:24:13 | INFO | __main__ | [540/1000] loss=4.8410 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:24:17 | INFO | __main__ | [560/1000] loss=4.2994 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:24:21 | INFO | __main__ | [580/1000] loss=0.7112 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-600
+18:24:25 | INFO | __main__ | [600/1000] loss=0.1218 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:24:29 | INFO | __main__ | [620/1000] loss=0.7934 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:24:33 | INFO | __main__ | [640/1000] loss=0.4147 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:24:37 | INFO | __main__ | [660/1000] loss=0.2857 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:24:42 | INFO | __main__ | [680/1000] loss=0.0885 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.22s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-700
+18:24:46 | INFO | __main__ | [700/1000] loss=0.0630 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.22s/it)
+18:24:50 | INFO | __main__ | [720/1000] loss=0.0728 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:24:54 | INFO | __main__ | [740/1000] loss=0.0341 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:24:58 | INFO | __main__ | [760/1000] loss=0.0510 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:25:02 | INFO | __main__ | [780/1000] loss=0.0130 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.22s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-800
+18:25:06 | INFO | __main__ | [800/1000] loss=0.1239 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:25:10 | INFO | __main__ | [820/1000] loss=0.0693 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:25:15 | INFO | __main__ | [840/1000] loss=0.0464 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:25:19 | INFO | __main__ | [860/1000] loss=0.0367 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:25:23 | INFO | __main__ | [880/1000] loss=0.0185 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-900
+18:25:27 | INFO | __main__ | [900/1000] loss=0.0119 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.22s/it)
+18:25:31 | INFO | __main__ | [920/1000] loss=0.0804 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:25:35 | INFO | __main__ | [940/1000] loss=0.0905 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.20s/it)
+18:25:40 | INFO | __main__ | [960/1000] loss=0.0681 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.21s/it)
+18:25:43 | INFO | __main__ | [980/1000] loss=0.1541 lr_core=5.00e-05 lr_vlm=5.00e-05 (0.18s/it)
+💾 Saving model to /home/zx/vla_project/X-VLA-main/runnings/bridge_lora_only/ckpt-1000
+8s/it)

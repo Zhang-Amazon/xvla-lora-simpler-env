@@ -1,0 +1,81 @@
+model,run,task,episode_id,init_id,env_seed,model_seed,success,steps,max_steps,exception,duration_sec,video,notes
+Base,formal1,widowx_put_eggplant_in_basket,0,0,default,default,1,28,1200,,2.2,videos/base/eggplant/widowx_put_eggplant_in_basket_0_1.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,1,1,default,default,1,29,1200,,2.3,videos/base/eggplant/widowx_put_eggplant_in_basket_1_1.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,2,2,default,default,0,1200,1200,timeout(1200),87.8,videos/base/eggplant/widowx_put_eggplant_in_basket_2_0.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,3,3,default,default,1,30,1200,,2.2,videos/base/eggplant/widowx_put_eggplant_in_basket_3_1.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,4,4,default,default,1,30,1200,,2.4,videos/base/eggplant/widowx_put_eggplant_in_basket_4_1.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,5,5,default,default,1,190,1200,,14.5,videos/base/eggplant/widowx_put_eggplant_in_basket_5_1.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,6,6,default,default,1,30,1200,,2.4,videos/base/eggplant/widowx_put_eggplant_in_basket_6_1.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,7,7,default,default,1,36,1200,,3.2,videos/base/eggplant/widowx_put_eggplant_in_basket_7_1.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,8,8,default,default,0,1200,1200,timeout(1200),91.4,videos/base/eggplant/widowx_put_eggplant_in_basket_8_0.00.mp4,
+Base,formal1,widowx_put_eggplant_in_basket,9,9,default,default,1,27,1200,,2.0,videos/base/eggplant/widowx_put_eggplant_in_basket_9_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,0,0,default,default,1,29,1200,,2.0,videos/base/spoon/widowx_spoon_on_towel_0_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,1,1,default,default,1,36,1200,,2.7,videos/base/spoon/widowx_spoon_on_towel_1_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,2,2,default,default,1,58,1200,,3.7,videos/base/spoon/widowx_spoon_on_towel_2_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,3,3,default,default,1,33,1200,,2.6,videos/base/spoon/widowx_spoon_on_towel_3_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,4,4,default,default,1,1139,1200,,70.7,videos/base/spoon/widowx_spoon_on_towel_4_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,5,5,default,default,1,37,1200,,2.5,videos/base/spoon/widowx_spoon_on_towel_5_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,6,6,default,default,1,27,1200,,1.7,videos/base/spoon/widowx_spoon_on_towel_6_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,7,7,default,default,1,31,1200,,2.3,videos/base/spoon/widowx_spoon_on_towel_7_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,8,8,default,default,1,26,1200,,1.7,videos/base/spoon/widowx_spoon_on_towel_8_1.00.mp4,
+Base,formal1,widowx_spoon_on_towel,9,9,default,default,1,31,1200,,2.4,videos/base/spoon/widowx_spoon_on_towel_9_1.00.mp4,
+Final,formal1,widowx_put_eggplant_in_basket,0,0,default,default,0,1200,1200,timeout(1200),,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,1,1,default,default,1,29,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,2,2,default,default,0,1200,1200,timeout(1200),,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,3,3,default,default,1,39,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,4,4,default,default,1,30,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,5,5,default,default,1,905,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,6,6,default,default,1,28,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,7,7,default,default,1,27,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,8,8,default,default,0,1200,1200,timeout(1200),,,round1; video not retained (step count from run log)
+Final,formal1,widowx_put_eggplant_in_basket,9,9,default,default,1,28,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,0,0,default,default,1,84,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,1,1,default,default,1,36,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,2,2,default,default,1,57,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,3,3,default,default,1,35,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,4,4,default,default,1,27,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,5,5,default,default,1,33,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,6,6,default,default,1,27,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,7,7,default,default,1,90,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,8,8,default,default,1,26,1200,,,,round1; video not retained (step count from run log)
+Final,formal1,widowx_spoon_on_towel,9,9,default,default,1,34,1200,,,,round1; video not retained (step count from run log)
+Final,formal2,widowx_put_eggplant_in_basket,0,0,default,default,1,61,1200,,6.8,videos/final/eggplant/widowx_put_eggplant_in_basket_0_1.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,1,1,default,default,1,30,1200,,2.7,videos/final/eggplant/widowx_put_eggplant_in_basket_1_1.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,2,2,default,default,0,1200,1200,timeout(1200),110.8,videos/final/eggplant/widowx_put_eggplant_in_basket_2_0.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,3,3,default,default,1,29,1200,,2.9,videos/final/eggplant/widowx_put_eggplant_in_basket_3_1.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,4,4,default,default,1,28,1200,,2.8,videos/final/eggplant/widowx_put_eggplant_in_basket_4_1.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,5,5,default,default,1,368,1200,,34.1,videos/final/eggplant/widowx_put_eggplant_in_basket_5_1.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,6,6,default,default,1,26,1200,,2.5,videos/final/eggplant/widowx_put_eggplant_in_basket_6_1.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,7,7,default,default,0,1200,1200,timeout(1200),110.7,videos/final/eggplant/widowx_put_eggplant_in_basket_7_0.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,8,8,default,default,1,148,1200,,13.9,videos/final/eggplant/widowx_put_eggplant_in_basket_8_1.00.mp4,
+Final,formal2,widowx_put_eggplant_in_basket,9,9,default,default,1,25,1200,,2.4,videos/final/eggplant/widowx_put_eggplant_in_basket_9_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,0,0,default,default,1,28,1200,,2.8,videos/final/spoon/widowx_spoon_on_towel_0_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,1,1,default,default,1,36,1200,,3.0,videos/final/spoon/widowx_spoon_on_towel_1_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,2,2,default,default,1,56,1200,,4.0,videos/final/spoon/widowx_spoon_on_towel_2_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,3,3,default,default,1,34,1200,,3.0,videos/final/spoon/widowx_spoon_on_towel_3_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,4,4,default,default,1,116,1200,,7.9,videos/final/spoon/widowx_spoon_on_towel_4_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,5,5,default,default,1,34,1200,,2.8,videos/final/spoon/widowx_spoon_on_towel_5_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,6,6,default,default,1,27,1200,,2.0,videos/final/spoon/widowx_spoon_on_towel_6_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,7,7,default,default,1,31,1200,,3.1,videos/final/spoon/widowx_spoon_on_towel_7_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,8,8,default,default,1,28,1200,,2.3,videos/final/spoon/widowx_spoon_on_towel_8_1.00.mp4,
+Final,formal2,widowx_spoon_on_towel,9,9,default,default,1,32,1200,,3.2,videos/final/spoon/widowx_spoon_on_towel_9_1.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,0,0,default,default,0,1200,1200,timeout(1200),113.0,videos/r1/eggplant/widowx_put_eggplant_in_basket_0_0.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,1,1,default,default,0,1200,1200,timeout(1200),114.5,videos/r1/eggplant/widowx_put_eggplant_in_basket_1_0.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,2,2,default,default,0,1200,1200,timeout(1200),116.1,videos/r1/eggplant/widowx_put_eggplant_in_basket_2_0.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,3,3,default,default,0,1200,1200,timeout(1200),114.3,videos/r1/eggplant/widowx_put_eggplant_in_basket_3_0.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,4,4,default,default,0,1200,1200,timeout(1200),115.4,videos/r1/eggplant/widowx_put_eggplant_in_basket_4_0.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,5,5,default,default,0,1200,1200,timeout(1200),119.2,videos/r1/eggplant/widowx_put_eggplant_in_basket_5_0.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,6,6,default,default,1,30,1200,,3.1,videos/r1/eggplant/widowx_put_eggplant_in_basket_6_1.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,7,7,default,default,0,1200,1200,timeout(1200),114.0,videos/r1/eggplant/widowx_put_eggplant_in_basket_7_0.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,8,8,default,default,0,1200,1200,timeout(1200),113.2,videos/r1/eggplant/widowx_put_eggplant_in_basket_8_0.00.mp4,
+Final-R1,ablation,widowx_put_eggplant_in_basket,9,9,default,default,0,1200,1200,timeout(1200),113.6,videos/r1/eggplant/widowx_put_eggplant_in_basket_9_0.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,0,0,default,default,0,1200,1200,timeout(1200),74.9,videos/r1/spoon/widowx_spoon_on_towel_0_0.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,1,1,default,default,1,118,1200,,9.3,videos/r1/spoon/widowx_spoon_on_towel_1_1.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,2,2,default,default,1,178,1200,,12.1,videos/r1/spoon/widowx_spoon_on_towel_2_1.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,3,3,default,default,1,177,1200,,12.3,videos/r1/spoon/widowx_spoon_on_towel_3_1.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,4,4,default,default,0,1200,1200,timeout(1200),80.5,videos/r1/spoon/widowx_spoon_on_towel_4_0.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,5,5,default,default,1,808,1200,,56.5,videos/r1/spoon/widowx_spoon_on_towel_5_1.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,6,6,default,default,1,877,1200,,62.5,videos/r1/spoon/widowx_spoon_on_towel_6_1.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,7,7,default,default,1,97,1200,,7.8,videos/r1/spoon/widowx_spoon_on_towel_7_1.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,8,8,default,default,0,1200,1200,timeout(1200),90.8,videos/r1/spoon/widowx_spoon_on_towel_8_0.00.mp4,
+Final-R1,ablation,widowx_spoon_on_towel,9,9,default,default,1,208,1200,,15.2,videos/r1/spoon/widowx_spoon_on_towel_9_1.00.mp4,

@@ -1,0 +1,10 @@
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 112.99791502952576, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_0_0.00.mp4", "proc_id": 0}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 114.51829934120178, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_1_0.00.mp4", "proc_id": 1}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 116.08498859405518, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_2_0.00.mp4", "proc_id": 2}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 114.3332998752594, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_3_0.00.mp4", "proc_id": 3}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 115.38452672958374, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_4_0.00.mp4", "proc_id": 4}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 119.21360564231873, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_5_0.00.mp4", "proc_id": 5}
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 30, "duration_sec": 3.0932178497314453, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_6_1.00.mp4", "proc_id": 6}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 114.01207208633423, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_7_0.00.mp4", "proc_id": 7}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 113.21869421005249, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_8_0.00.mp4", "proc_id": 8}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 113.61692190170288, "output": "logs_final_eggplant/widowx_put_eggplant_in_basket_9_0.00.mp4", "proc_id": 9}

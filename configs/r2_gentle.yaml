@@ -1,0 +1,43 @@
+# R2: gentle interface update. Development-only comparison; not formally evaluated.
+name: R2-gentle
+role: development-comparison
+base_model: 2toINF/X-VLA-WidowX
+train_metas: BridgeData/bridge_train_meta_v2.json
+data:
+  train_trajectories: 1217
+  val_trajectories: 133
+  batch_size: 1
+  precision: fp32
+optimizer:
+  name: AdamW
+  betas: [0.9, 0.95]
+  weight_decay: 0.0
+  max_grad_norm: 1.0
+schedule:
+  learning_rate: 2.0e-5
+  learning_coef: 1.0
+  soft_lr_scale: 1.0
+  head_lr_scale: 1.0
+  iters: 1500
+  freeze_steps: 500
+  warmup_steps: 200
+  use_cosine_decay: true
+  min_lr_ratio: 0.1
+logging:
+  save_interval: 250
+  log_interval: 20
+  seed: 0
+lora:
+  r: 8
+  alpha: 16
+  dropout: 0.0
+  bias: none
+  target_modules: all-linear
+  modules_to_save:
+    - transformer.soft_prompt_hub
+    - transformer.action_encoder
+    - transformer.action_decoder
+parameters:
+  trainable: 11868760
+  total: 891351216
+  trainable_pct: 1.3315

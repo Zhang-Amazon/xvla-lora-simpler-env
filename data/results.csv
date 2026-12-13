@@ -1,0 +1,9 @@
+model,run,task,n_episodes,n_success,success_rate,median_steps,median_success_steps
+Base,formal1,widowx_put_eggplant_in_basket,10,8,80.0%,30,30
+Base,formal1,widowx_spoon_on_towel,10,10,100.0%,32,32
+Final,formal1,widowx_put_eggplant_in_basket,10,7,70.0%,34.5,29
+Final,formal1,widowx_spoon_on_towel,10,10,100.0%,34.5,34.5
+Final,formal2,widowx_put_eggplant_in_basket,10,8,80.0%,45.5,29.5
+Final,formal2,widowx_spoon_on_towel,10,10,100.0%,33,33
+Final-R1,ablation,widowx_put_eggplant_in_basket,10,1,10.0%,1200,30
+Final-R1,ablation,widowx_spoon_on_towel,10,7,70.0%,508,178

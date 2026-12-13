@@ -1,0 +1,49 @@
+task,episode_id,split,env_seed,init_id,init_options,max_steps,control_freq_hz,used_for
+widowx_spoon_on_towel,0,formal,default,0,"{""obj_init_options"": {""episode_id"": 0}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,1,formal,default,1,"{""obj_init_options"": {""episode_id"": 1}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,2,formal,default,2,"{""obj_init_options"": {""episode_id"": 2}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,3,formal,default,3,"{""obj_init_options"": {""episode_id"": 3}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,4,formal,default,4,"{""obj_init_options"": {""episode_id"": 4}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,5,formal,default,5,"{""obj_init_options"": {""episode_id"": 5}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,6,formal,default,6,"{""obj_init_options"": {""episode_id"": 6}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,7,formal,default,7,"{""obj_init_options"": {""episode_id"": 7}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,8,formal,default,8,"{""obj_init_options"": {""episode_id"": 8}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,9,formal,default,9,"{""obj_init_options"": {""episode_id"": 9}}",1200,5,正式评测（Base / Final / R1）
+widowx_spoon_on_towel,10,dev,default,10,"{""obj_init_options"": {""episode_id"": 10}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,11,dev,default,11,"{""obj_init_options"": {""episode_id"": 11}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,12,dev,default,12,"{""obj_init_options"": {""episode_id"": 12}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,13,dev,default,13,"{""obj_init_options"": {""episode_id"": 13}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,14,dev,default,14,"{""obj_init_options"": {""episode_id"": 14}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,15,dev,default,15,"{""obj_init_options"": {""episode_id"": 15}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,16,dev,default,16,"{""obj_init_options"": {""episode_id"": 16}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,17,dev,default,17,"{""obj_init_options"": {""episode_id"": 17}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,18,dev,default,18,"{""obj_init_options"": {""episode_id"": 18}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,19,dev,default,19,"{""obj_init_options"": {""episode_id"": 19}}",1200,5,开发、调参与 checkpoint 选择
+widowx_spoon_on_towel,20,reserve,default,20,"{""obj_init_options"": {""episode_id"": 20}}",1200,5,预留，未使用
+widowx_spoon_on_towel,21,reserve,default,21,"{""obj_init_options"": {""episode_id"": 21}}",1200,5,预留，未使用
+widowx_spoon_on_towel,22,reserve,default,22,"{""obj_init_options"": {""episode_id"": 22}}",1200,5,预留，未使用
+widowx_spoon_on_towel,23,reserve,default,23,"{""obj_init_options"": {""episode_id"": 23}}",1200,5,预留，未使用
+widowx_put_eggplant_in_basket,0,formal,default,0,"{""obj_init_options"": {""episode_id"": 0}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,1,formal,default,1,"{""obj_init_options"": {""episode_id"": 1}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,2,formal,default,2,"{""obj_init_options"": {""episode_id"": 2}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,3,formal,default,3,"{""obj_init_options"": {""episode_id"": 3}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,4,formal,default,4,"{""obj_init_options"": {""episode_id"": 4}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,5,formal,default,5,"{""obj_init_options"": {""episode_id"": 5}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,6,formal,default,6,"{""obj_init_options"": {""episode_id"": 6}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,7,formal,default,7,"{""obj_init_options"": {""episode_id"": 7}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,8,formal,default,8,"{""obj_init_options"": {""episode_id"": 8}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,9,formal,default,9,"{""obj_init_options"": {""episode_id"": 9}}",1200,5,正式评测（Base / Final / R1）
+widowx_put_eggplant_in_basket,10,dev,default,10,"{""obj_init_options"": {""episode_id"": 10}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,11,dev,default,11,"{""obj_init_options"": {""episode_id"": 11}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,12,dev,default,12,"{""obj_init_options"": {""episode_id"": 12}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,13,dev,default,13,"{""obj_init_options"": {""episode_id"": 13}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,14,dev,default,14,"{""obj_init_options"": {""episode_id"": 14}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,15,dev,default,15,"{""obj_init_options"": {""episode_id"": 15}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,16,dev,default,16,"{""obj_init_options"": {""episode_id"": 16}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,17,dev,default,17,"{""obj_init_options"": {""episode_id"": 17}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,18,dev,default,18,"{""obj_init_options"": {""episode_id"": 18}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,19,dev,default,19,"{""obj_init_options"": {""episode_id"": 19}}",1200,5,开发、调参与 checkpoint 选择
+widowx_put_eggplant_in_basket,20,reserve,default,20,"{""obj_init_options"": {""episode_id"": 20}}",1200,5,预留，未使用
+widowx_put_eggplant_in_basket,21,reserve,default,21,"{""obj_init_options"": {""episode_id"": 21}}",1200,5,预留，未使用
+widowx_put_eggplant_in_basket,22,reserve,default,22,"{""obj_init_options"": {""episode_id"": 22}}",1200,5,预留，未使用
+widowx_put_eggplant_in_basket,23,reserve,default,23,"{""obj_init_options"": {""episode_id"": 23}}",1200,5,预留，未使用

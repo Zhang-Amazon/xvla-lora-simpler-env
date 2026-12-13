@@ -1,0 +1,30 @@
+Final checkpoint（R3，ckpt-1000）
+================================
+
+Download  : https://github.com/Zhang-Amazon/xvla-lora-simpler-env/releases/download/v1.0/ckpt-1000.zip
+Release   : https://github.com/Zhang-Amazon/xvla-lora-simpler-env/releases/tag/v1.0
+SHA256    : 4fe9b501f63c98162ee355ef019f5ef8f94e994c5ae63dae30b0e9865bf943fe
+Size      : 43,834,929 bytes (42 MB zip; about 45 MB unzipped)
+Format    : PEFT LoRA adapter
+            adapter_config.json + adapter_model.safetensors + state.json + README.md
+
+Base      : 2toINF/X-VLA-WidowX
+            https://huggingface.co/2toINF/X-VLA-WidowX
+Code      : https://github.com/2toinf/X-VLA
+            commit e43cebae92628eb667f4c8b273bffd85e0127c0f
+Selection : R3 (LoRA-only, frozen interface), ckpt-1000
+            dev T2 (states 10-19) 9/10; val loss 0.8040 (11,640 windows)
+            vs ckpt-200: dev 9/10, val loss 0.8523
+
+Load      : unzip ckpt-1000.zip
+            python serve/deploy.py --model_path <X-VLA-WidowX> \
+                --LoRA_path <ckpt-1000> --port 8001
+
+Notes
+=====
+- `adapter_config.json` 的 base_model_name_or_path 是训练机上的本地路径
+  (`/home/zx/vla_project/models/X-VLA-WidowX`)，加载时以 --model_path 为准。
+- `modules_to_save` 为 transformer.soft_prompt_hub / action_encoder /
+  action_decoder。R3 冻结了这三个接口模块，因此保存的是基座权重。
+- ckpt-5000-R1 是失败的激进消融（B-SimplerScore 40.0），不是 Final；
+  本次 Release 不提供该权重。

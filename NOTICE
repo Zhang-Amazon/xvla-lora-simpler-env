@@ -1,0 +1,23 @@
+VLA 轻量微调与 SimplerEnv 闭环评测（B 类）
+Copyright 2026 复旦大学机器学习课程 B 类项目组
+
+本仓库包含或修改了以下开源项目的代码：
+
+1. X-VLA
+   https://github.com/2toinf/X-VLA
+   Copyright (c) 2toINF
+   Licensed under the Apache License, Version 2.0.
+
+2. SimplerEnv
+   https://github.com/simpler-env/SimplerEnv
+   Copyright (c) SimplerEnv Authors
+   Licensed under the Apache License, Version 2.0.
+   本仓库的 WidowX client 基于 255isWhite/SimplerEnv fork 修改，
+   仅增加 --start_id / --num_episodes、5 fps 录像与结尾定格。
+
+3. BridgeData V2
+   https://rail-berkeley.github.io/bridgedata/
+   数据不随本仓库分发；scripts/ 仅用于把本地下载的数据转换为训练格式。
+
+原始代码的版权归各自作者所有。本仓库新增的数据处理、训练配置、评测封装和
+文档由课程项目组编写，同样按 Apache License 2.0 发布。

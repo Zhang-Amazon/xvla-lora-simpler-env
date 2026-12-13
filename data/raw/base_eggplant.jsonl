@@ -1,0 +1,10 @@
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 28, "duration_sec": 2.1742520332336426, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_0_1.00.mp4", "proc_id": 0}
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 29, "duration_sec": 2.25036358833313, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_1_1.00.mp4", "proc_id": 1}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 87.77862787246704, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_2_0.00.mp4", "proc_id": 2}
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 30, "duration_sec": 2.228114128112793, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_3_1.00.mp4", "proc_id": 3}
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 30, "duration_sec": 2.4408791065216064, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_4_1.00.mp4", "proc_id": 4}
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 190, "duration_sec": 14.489648818969727, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_5_1.00.mp4", "proc_id": 5}
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 30, "duration_sec": 2.381956100463867, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_6_1.00.mp4", "proc_id": 6}
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 36, "duration_sec": 3.1970407962799072, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_7_1.00.mp4", "proc_id": 7}
+{"task": "widowx_put_eggplant_in_basket", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 91.43750810623169, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_8_0.00.mp4", "proc_id": 8}
+{"task": "widowx_put_eggplant_in_basket", "reward": 1.0, "done": true, "steps": 27, "duration_sec": 2.0442745685577393, "output": "logs_base_eggplant/widowx_put_eggplant_in_basket_9_1.00.mp4", "proc_id": 9}

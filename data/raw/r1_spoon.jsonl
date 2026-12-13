@@ -1,0 +1,10 @@
+{"task": "widowx_spoon_on_towel", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 74.94053196907043, "output": "logs_final_spoon/widowx_spoon_on_towel_0_0.00.mp4", "proc_id": 0}
+{"task": "widowx_spoon_on_towel", "reward": 1.0, "done": true, "steps": 118, "duration_sec": 9.292001247406006, "output": "logs_final_spoon/widowx_spoon_on_towel_1_1.00.mp4", "proc_id": 1}
+{"task": "widowx_spoon_on_towel", "reward": 1.0, "done": true, "steps": 178, "duration_sec": 12.101883888244629, "output": "logs_final_spoon/widowx_spoon_on_towel_2_1.00.mp4", "proc_id": 2}
+{"task": "widowx_spoon_on_towel", "reward": 1.0, "done": true, "steps": 177, "duration_sec": 12.277952671051025, "output": "logs_final_spoon/widowx_spoon_on_towel_3_1.00.mp4", "proc_id": 3}
+{"task": "widowx_spoon_on_towel", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 80.45112180709839, "output": "logs_final_spoon/widowx_spoon_on_towel_4_0.00.mp4", "proc_id": 4}
+{"task": "widowx_spoon_on_towel", "reward": 1.0, "done": true, "steps": 808, "duration_sec": 56.548922538757324, "output": "logs_final_spoon/widowx_spoon_on_towel_5_1.00.mp4", "proc_id": 5}
+{"task": "widowx_spoon_on_towel", "reward": 1.0, "done": true, "steps": 877, "duration_sec": 62.48386812210083, "output": "logs_final_spoon/widowx_spoon_on_towel_6_1.00.mp4", "proc_id": 6}
+{"task": "widowx_spoon_on_towel", "reward": 1.0, "done": true, "steps": 97, "duration_sec": 7.815838575363159, "output": "logs_final_spoon/widowx_spoon_on_towel_7_1.00.mp4", "proc_id": 7}
+{"task": "widowx_spoon_on_towel", "reward": 0.0, "done": false, "steps": 1200, "duration_sec": 90.78009104728699, "output": "logs_final_spoon/widowx_spoon_on_towel_8_0.00.mp4", "proc_id": 8}
+{"task": "widowx_spoon_on_towel", "reward": 1.0, "done": true, "steps": 208, "duration_sec": 15.15055227279663, "output": "logs_final_spoon/widowx_spoon_on_towel_9_1.00.mp4", "proc_id": 9}

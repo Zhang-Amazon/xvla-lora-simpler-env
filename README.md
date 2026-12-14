@@ -171,6 +171,21 @@ cd SimplerEnv/ManiSkill2_real2sim && pip install -e . && cd .. && pip install -e
 `bias=none`，`modules_to_save` 为 `soft_prompt_hub`、`action_encoder`、`action_decoder`。
 批大小 1，fp32，AdamW(0.9, 0.95)。
 
+"仅 LoRA"不等于"只调语言模型"：`all-linear` 在 Florence2 主干上命中三个组件，
+逐键解析 `adapter_model.safetensors` 得到下表（LoRA 合计 8,028,160，约占 891M 的 0.90%）。
+
+| 组件 | 被替换的线性层 | LoRA 参数 | 占 LoRA |
+|---|---|---:|---:|
+| DaViT 视觉塔 | 12 个 block 的 channel/spatial 注意力 qkv、proj 与 FFN | 3,080,192 | 38.4% |
+| Florence2 语言 encoder | 12 层的 q/k/v/out_proj 与 fc1/fc2 | 1,769,472 | 22.0% |
+| Soft-Prompted Transformer | 24 层的 qkv、attn.proj、fc1、fc2 | 3,145,728 | 39.2% |
+| 跨模态投影 | `vlm_proj`、`aux_visual_proj` | 32,768 | 0.4% |
+
+W、bias、LayerNorm、embedding 不更新；q/k/v 全部带 LoRA，更新量为
+`(alpha/r)·B(Ax) = 2·B(Ax)`。动作接口由 `modules_to_save` 全量保存，
+R1/R2 训练、R3 用 `--head_lr_scale 0 --soft_lr_scale 0` 冻结，
+故 11.87M = 8.03M LoRA + 3.84M 接口。
+
 | 项目 | R1 激进 | R2 温和接口 | R3 仅主干（Final） |
 |---|---|---|---|
 | 数据 | 599 条 | 1,350 条 | 1,350 条 |
